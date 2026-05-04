@@ -1,0 +1,26 @@
+[
+  {
+    "date": "12-12-12",
+    "temperature": 12.0,
+    "description": "фверрфео",
+    "precipitation": true
+  },
+  {
+    "date": "01-01-01",
+    "temperature": 567890.0,
+    "description": "вап",
+    "precipitation": false
+  },
+  {
+    "date": "12-1-12",
+    "temperature": -1000000000.0,
+    "description": "гшрлдпвпрпорлодод",
+    "precipitation": false
+  },
+  {
+    "date": "10-10-10",
+    "temperature": -10.0,
+    "description": "кувкар",
+    "precipitation": true
+  }
+]
